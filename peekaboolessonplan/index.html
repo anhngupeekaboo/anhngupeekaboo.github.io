@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Lesson plan · Peekaboo</title>
+<!-- Trang nạp: nội dung thật nằm ở repo peekabooworksheets, file lesson-plan/index.html. Sửa ở đó, không sửa ở đây. -->
+</head><body><p id="m" style="font:600 16px sans-serif;text-align:center;margin-top:30vh">Loading…</p>
+<script>
+(function () {
+  var SRC = '/peekabooworksheets/lesson-plan/';
+  fetch(SRC + 'index.html', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw r; return r.text(); }).then(function (h) {
+    h = h.replace(/<head>/i, '<head><base href="' + SRC + '">');
+    document.open(); document.write(h); document.close();
+  }).catch(function () { document.getElementById('m').textContent = 'Không tải được trang. Vui lòng kiểm tra mạng và tải lại. / Could not load, please refresh.'; });
+})();
+</script></body></html>
